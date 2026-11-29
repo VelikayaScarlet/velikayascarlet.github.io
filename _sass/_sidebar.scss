@@ -153,18 +153,18 @@
   margin: 0;
 
   @include breakpoint($large) {
-    margin-top: 10px;
-    margin-bottom: 20px;
+    margin-top: 8px;
+    margin-bottom: 10px;
   }
 }
 
 .author__motto {
   white-space: normal;
-  margin-bottom: 1em;
   font-family: "LXGW WenKai", "FZKai-Z03", "Kaiti SC", STKaiti, KaiTi, serif;
-  font-size: 0.95em;
-  line-height: 1.65;
+  font-size: 1.12em;
+  line-height: 1.55;
   letter-spacing: 0.03em;
+  transition: color 0.2s ease, transform 0.2s ease;
 }
 
 .author__urls-wrapper {
@@ -299,6 +299,24 @@
     transition: border-color 0.15s;
     &:hover {
       border-left-color: $primary-color;
+    }
+  }
+}
+
+.author__urls li.author__motto-item {
+  border-left-color: $primary-color;
+  padding-top: 0.15em;
+  padding-bottom: 0.15em;
+  margin-bottom: 0.45em;
+  border-radius: 0 4px 4px 0;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: rgba($primary-color, 0.06);
+
+    .author__motto {
+      color: $primary-color;
+      transform: translateX(4px);
     }
   }
 }
