@@ -2,14 +2,19 @@
 layout: compress
 ---
 <!doctype html>
-<html lang="en">
+<html lang="{{ page.lang | default: 'en' }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Curriculum Vitae | Tian Lan</title>
+    <title>{{ page.title | default: 'Curriculum Vitae' }} | Tian Lan</title>
     <meta name="description" content="Tian Lan's curriculum vitae: education, research interests, selected publications, awards, and skills.">
     <link rel="icon" type="image/png" href="{{ '/images/favicon-32x32.png' | relative_url }}">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
+    {% if page.lang == 'zh-CN' %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+    {% endif %}
     <style>
       * { box-sizing: border-box; }
       body {
@@ -20,7 +25,7 @@ layout: compress
           radial-gradient(640px 360px at 15% 0%, rgba(56, 97, 138, 0.07), transparent 70%),
           radial-gradient(520px 320px at 85% 4%, rgba(180, 146, 102, 0.07), transparent 70%),
           #eceff2;
-        font: 15px/1.28 "Sitka Text", Georgia, serif;
+        font: 15px/1.28 "Sitka Text", "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
         -webkit-font-smoothing: antialiased;
       }
 
@@ -117,7 +122,11 @@ layout: compress
       .cv-entry-title { float: left; max-width: 68%; margin: 5px 0 1px; }
       .cv-date { margin: 5px 0 1px; text-align: right; color: #111; font-size: 14px; }
       .cv-date + p { clear: both; margin-bottom: 8px; }
-      .cv-date + p::first-line { font-style: italic; }
+      html[lang="en"] .cv-date + p::first-line { font-style: italic; }
+      .cv-page-break {
+        margin: 26px 0;
+        border-top: 1px dashed rgba(15, 23, 42, 0.18);
+      }
       ul { margin: 3px 0 8px; padding-left: 17px; }
       li { margin: 0 0 7px; padding-left: 2px; }
       table { width: 100%; border-collapse: collapse; font-size: 15px; }
@@ -172,7 +181,7 @@ layout: compress
 
       @page { size: A4; margin: 15mm 17mm; }
       @media print {
-        body { background: #fff; color: #000; min-height: 0; font-family: "Sitka Text", Georgia, serif; font-size: 10pt; line-height: 1.17; }
+        body { background: #fff; color: #000; min-height: 0; font-family: "Sitka Text", "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 10pt; line-height: 1.17; }
         .cv-toolbar { display: none !important; }
         .cv-document { width: auto; max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
         h1 { font-size: 18pt; margin: 0 0 3pt; }
@@ -194,6 +203,13 @@ layout: compress
           -webkit-print-color-adjust: exact;
           print-color-adjust: exact;
         }
+        .cv-page-break {
+          margin: 0;
+          border: 0;
+          height: 0;
+          break-before: page;
+          page-break-before: always;
+        }
       }
     </style>
   </head>
@@ -205,13 +221,18 @@ layout: compress
           <span>Back to homepage</span>
         </a>
         <div class="cv-actions">
+          {% if page.lang == 'zh-CN' %}
+          <a class="cv-print" href="{{ '/cv/' | relative_url }}">English CV</a>
+          {% else %}
+          <a class="cv-print" href="{{ '/cv-zh/' | relative_url }}">中文简历</a>
           <a class="cv-print" href="{{ '/assets/cv/Tian-Lan-CV.pdf' | relative_url }}" download="Tian-Lan-CV.pdf">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>
             Download PDF
           </a>
+          {% endif %}
           <button class="cv-print" type="button" onclick="window.print()">
             <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6zM18 12h.01"/></svg>
-            Print
+            {% if page.lang == 'zh-CN' %}打印 / 导出 PDF{% else %}Print{% endif %}
           </button>
         </div>
       </div>
