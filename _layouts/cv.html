@@ -70,6 +70,8 @@ layout: compress
         display: inline-flex;
         align-items: center;
         gap: 7px;
+        white-space: nowrap;
+        text-decoration: none;
         border: 1px solid rgba(15, 23, 42, 0.14);
         border-radius: 999px;
         padding: 7px 15px;
@@ -83,6 +85,7 @@ layout: compress
         transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease, background-color 150ms ease;
       }
       .cv-print:hover {
+        text-decoration: none;
         background: #f8fafc;
         border-color: rgba(15, 23, 42, 0.24);
         box-shadow: 0 4px 12px -4px rgba(15, 23, 42, 0.14);
@@ -154,7 +157,9 @@ layout: compress
         .cv-toolbar__inner { padding: 11px 18px; }
       }
 
-      @media (max-width: 620px) {
+      @media screen and (max-width: 620px) {
+        .cv-toolbar__inner { flex-wrap: wrap; gap: 6px; }
+        .cv-actions { gap: 6px; flex-wrap: wrap; }
         body { background: #fff; font-size: 14px; }
         .cv-document { padding: 24px 20px 32px; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
         h1 { font-size: 26px; }
@@ -167,7 +172,7 @@ layout: compress
 
       @page { size: A4; margin: 15mm 17mm; }
       @media print {
-        body { background: #fff; color: #000; font-family: "Sitka Text", Georgia, serif; font-size: 10pt; line-height: 1.17; }
+        body { background: #fff; color: #000; min-height: 0; font-family: "Sitka Text", Georgia, serif; font-size: 10pt; line-height: 1.17; }
         .cv-toolbar { display: none !important; }
         .cv-document { width: auto; max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
         h1 { font-size: 18pt; margin: 0 0 3pt; }
@@ -183,7 +188,12 @@ layout: compress
         table { font-size: 10pt; }
         tr { break-inside: avoid; }
         td { padding: 1pt 0; }
-        a { color: #000; text-decoration: none; }
+        .cv-document a {
+          color: #075db1;
+          text-decoration: underline;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
       }
     </style>
   </head>
@@ -195,9 +205,13 @@ layout: compress
           <span>Back to homepage</span>
         </a>
         <div class="cv-actions">
+          <a class="cv-print" href="{{ '/assets/cv/Tian-Lan-CV.pdf' | relative_url }}" download="Tian-Lan-CV.pdf">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>
+            Download PDF
+          </a>
           <button class="cv-print" type="button" onclick="window.print()">
             <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6zM18 12h.01"/></svg>
-            Print / Save PDF
+            Print
           </button>
         </div>
       </div>

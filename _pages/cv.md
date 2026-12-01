@@ -40,7 +40,7 @@ Bachelor of Engineering in Computer Science
 ## Research Interests
 
 **Human-centered NLP:** Bias & Fairness, (Sub)Cultures, and Social Awareness  
-**Multilingual:** Multilingual and Low-resource Language Systems  
+**Multilingual & Chinese NLP:** Multilingual and Low-resource Language Systems  
 **Poems in LLMs:** Classical and Modern Chinese Poems x LLMs
 
 ## Selected Publications
