@@ -279,10 +279,16 @@ layout: compress
           <span>Back to homepage</span>
         </a>
         <div class="cv-actions">
-          {% if page.lang == 'zh-CN' %}
-          <a class="cv-print" href="{{ '/cv/' | relative_url }}">English CV</a>
-          {% else %}
+          {% if page.url != '/cv/' %}
+          <a class="cv-print" href="{{ '/cv/' | relative_url }}">1-Page CV</a>
+          {% endif %}
+          {% if page.url != '/cv-2p/' %}
+          <a class="cv-print" href="{{ '/cv-2p/' | relative_url }}">2-Page CV</a>
+          {% endif %}
+          {% if page.url != '/cv-zh/' %}
           <a class="cv-print" href="{{ '/cv-zh/' | relative_url }}">中文简历</a>
+          {% endif %}
+          {% if page.url == '/cv/' %}
           <a class="cv-print" href="{{ '/assets/cv/Tian-Lan-CV.pdf' | relative_url }}" download="Tian-Lan-CV.pdf">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>
             Download PDF
