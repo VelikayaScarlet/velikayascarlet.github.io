@@ -44,8 +44,7 @@ paginated: true
 ## 研究方向
 
 **以人为本的自然语言处理（Human-centered NLP）：**偏见与公平性、亚文化理解与社会认知  
-**多语言与中文 NLP（Multilingual & Chinese NLP）：**多语言与低资源语言系统、中文自然语言处理  
-**大模型与诗歌（Poems in LLMs）：**古典诗词与现代汉语诗歌的生成检测与诗意逻辑理解
+**多语言与中文 NLP（Multilingual & Chinese NLP）：**多语言与低资源语言系统、中文自然语言处理、大模型与诗歌
 
 ## 代表性论文
 
