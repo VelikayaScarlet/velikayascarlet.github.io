@@ -1,8 +1,8 @@
 {
   "week": "2026-W51",
   "identity": "account",
-  "slot_end": 1797174000,
-  "source_time": "2026-12-13T23:57:52.930000+09:00",
+  "slot_end": 1797174360,
+  "source_time": "2026-12-14T00:03:15.498000+09:00",
   "daily": {
     "2026-11-23": [
       {
@@ -1202,6 +1202,38 @@
         "mib_minutes": 12043224,
         "rated_mib_minutes": 12043224,
         "h100_hours": 1.5453051565342637
+      }
+    ],
+    "2026-12-14": [
+      {
+        "nickname": "zhong",
+        "mib_minutes": 732138,
+        "rated_mib_minutes": 732138,
+        "h100_hours": 0.06834734911829606
+      },
+      {
+        "nickname": "yihang",
+        "mib_minutes": 2012688,
+        "rated_mib_minutes": 2012688,
+        "h100_hours": 0.09571709058483713
+      },
+      {
+        "nickname": "nakamori",
+        "mib_minutes": 231264,
+        "rated_mib_minutes": 231264,
+        "h100_hours": 0.02967423438447544
+      },
+      {
+        "nickname": "tarutani",
+        "mib_minutes": 899160,
+        "rated_mib_minutes": 899160,
+        "h100_hours": 0.057687068867495445
+      },
+      {
+        "nickname": "youyuan",
+        "mib_minutes": 420414,
+        "rated_mib_minutes": 420414,
+        "h100_hours": 0.022309499004465654
       }
     ]
   },
@@ -21081,6 +21113,38 @@
         "rated_mib_minutes": 72324,
         "h100_hours": 0.005462605571306918
       }
+    ],
+    "2026-12-14T00": [
+      {
+        "nickname": "zhong",
+        "mib_minutes": 732138,
+        "rated_mib_minutes": 732138,
+        "h100_hours": 0.06834734911829606
+      },
+      {
+        "nickname": "yihang",
+        "mib_minutes": 2012688,
+        "rated_mib_minutes": 2012688,
+        "h100_hours": 0.09571709058483713
+      },
+      {
+        "nickname": "nakamori",
+        "mib_minutes": 231264,
+        "rated_mib_minutes": 231264,
+        "h100_hours": 0.02967423438447544
+      },
+      {
+        "nickname": "tarutani",
+        "mib_minutes": 899160,
+        "rated_mib_minutes": 899160,
+        "h100_hours": 0.057687068867495445
+      },
+      {
+        "nickname": "youyuan",
+        "mib_minutes": 420414,
+        "rated_mib_minutes": 420414,
+        "h100_hours": 0.022309499004465654
+      }
     ]
   },
   "five_minutes": {
@@ -22425,13 +22489,76 @@
         "rated_mib_minutes": 420336,
         "h100_hours": 0.022305359891775907
       }
+    ],
+    "2026-12-14T00:00": [
+      {
+        "nickname": "zhong",
+        "mib_minutes": 732138,
+        "rated_mib_minutes": 732138,
+        "h100_hours": 0.06834734911829606
+      },
+      {
+        "nickname": "yihang",
+        "mib_minutes": 2012688,
+        "rated_mib_minutes": 2012688,
+        "h100_hours": 0.09571709058483713
+      },
+      {
+        "nickname": "nakamori",
+        "mib_minutes": 231264,
+        "rated_mib_minutes": 231264,
+        "h100_hours": 0.02967423438447544
+      },
+      {
+        "nickname": "tarutani",
+        "mib_minutes": 899160,
+        "rated_mib_minutes": 899160,
+        "h100_hours": 0.057687068867495445
+      },
+      {
+        "nickname": "youyuan",
+        "mib_minutes": 420414,
+        "rated_mib_minutes": 420414,
+        "h100_hours": 0.022309499004465654
+      }
     ]
   },
   "capacity": {
     "mib": 2986593,
     "h100": 13.266221952698587
   },
-  "ranking": [],
+  "ranking": [
+    {
+      "nickname": "yihang",
+      "mib_minutes": 2012688,
+      "rated_mib_minutes": 2012688,
+      "h100_hours": 0.09571709058483713
+    },
+    {
+      "nickname": "tarutani",
+      "mib_minutes": 899160,
+      "rated_mib_minutes": 899160,
+      "h100_hours": 0.057687068867495445
+    },
+    {
+      "nickname": "zhong",
+      "mib_minutes": 732138,
+      "rated_mib_minutes": 732138,
+      "h100_hours": 0.06834734911829606
+    },
+    {
+      "nickname": "youyuan",
+      "mib_minutes": 420414,
+      "rated_mib_minutes": 420414,
+      "h100_hours": 0.022309499004465654
+    },
+    {
+      "nickname": "nakamori",
+      "mib_minutes": 231264,
+      "rated_mib_minutes": 231264,
+      "h100_hours": 0.02967423438447544
+    }
+  ],
   "archive_months": [
     "2026-11"
   ]
