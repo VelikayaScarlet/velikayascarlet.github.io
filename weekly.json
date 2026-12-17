@@ -1,8 +1,8 @@
 {
   "week": "2026-W51",
   "identity": "account",
-  "slot_end": 1797534000,
-  "source_time": "2026-12-18T03:55:31.414000+09:00",
+  "slot_end": 1797534180,
+  "source_time": "2026-12-18T04:00:36.300000+09:00",
   "daily": {
     "2026-11-23": [
       {
@@ -1497,9 +1497,9 @@
     "2026-12-18": [
       {
         "nickname": "youyuan",
-        "mib_minutes": 87430386,
-        "rated_mib_minutes": 87430386,
-        "h100_hours": 5.951940625745693
+        "mib_minutes": 89305884,
+        "rated_mib_minutes": 89305884,
+        "h100_hours": 6.102979819644096
       },
       {
         "nickname": "urvashi",
@@ -1515,15 +1515,15 @@
       },
       {
         "nickname": "tarutani",
-        "mib_minutes": 43685536,
-        "rated_mib_minutes": 43685536,
-        "h100_hours": 2.8027164506266433
+        "mib_minutes": 44583184,
+        "rated_mib_minutes": 44583184,
+        "h100_hours": 2.8603065146806155
       },
       {
         "nickname": "yihang",
-        "mib_minutes": 79486144,
-        "rated_mib_minutes": 79486144,
-        "h100_hours": 3.934677055576902
+        "mib_minutes": 80641984,
+        "rated_mib_minutes": 80641984,
+        "h100_hours": 3.996012337773312
       }
     ]
   },
@@ -25197,27 +25197,13 @@
         "rated_mib_minutes": 16087218,
         "h100_hours": 0.8176383340990998
       }
-    ]
-  },
-  "five_minutes": {
-    "2026-12-18T00:00": [
+    ],
+    "2026-12-18T04": [
       {
         "nickname": "youyuan",
-        "mib_minutes": 1825122,
-        "rated_mib_minutes": 1825122,
-        "h100_hours": 0.1233031842709929
-      },
-      {
-        "nickname": "urvashi",
-        "mib_minutes": 21954,
-        "rated_mib_minutes": 21954,
-        "h100_hours": 0.0027394080961899844
-      },
-      {
-        "nickname": "imazu",
-        "mib_minutes": 435078,
-        "rated_mib_minutes": 435078,
-        "h100_hours": 0.055826270182686474
+        "mib_minutes": 1875498,
+        "rated_mib_minutes": 1875498,
+        "h100_hours": 0.1510391938984027
       },
       {
         "nickname": "tarutani",
@@ -25227,11 +25213,13 @@
       },
       {
         "nickname": "yihang",
-        "mib_minutes": 1818744,
-        "rated_mib_minutes": 1818744,
-        "h100_hours": 0.08931091943113904
+        "mib_minutes": 1155840,
+        "rated_mib_minutes": 1155840,
+        "h100_hours": 0.06133528219641016
       }
-    ],
+    ]
+  },
+  "five_minutes": {
     "2026-12-18T00:05": [
       {
         "nickname": "youyuan",
@@ -26411,6 +26399,26 @@
         "rated_mib_minutes": 1155840,
         "h100_hours": 0.06133528219641016
       }
+    ],
+    "2026-12-18T04:00": [
+      {
+        "nickname": "youyuan",
+        "mib_minutes": 1875498,
+        "rated_mib_minutes": 1875498,
+        "h100_hours": 0.1510391938984027
+      },
+      {
+        "nickname": "tarutani",
+        "mib_minutes": 897648,
+        "rated_mib_minutes": 897648,
+        "h100_hours": 0.057590064053972094
+      },
+      {
+        "nickname": "yihang",
+        "mib_minutes": 1155840,
+        "rated_mib_minutes": 1155840,
+        "h100_hours": 0.06133528219641016
+      }
     ]
   },
   "capacity": {
@@ -26420,21 +26428,21 @@
   "ranking": [
     {
       "nickname": "yihang",
-      "mib_minutes": 2331015428,
-      "rated_mib_minutes": 2331015428,
-      "h100_hours": 116.45011680999072
+      "mib_minutes": 2332171268,
+      "rated_mib_minutes": 2332171268,
+      "h100_hours": 116.51145209218713
     },
     {
       "nickname": "youyuan",
-      "mib_minutes": 1156630824,
-      "rated_mib_minutes": 1156630824,
-      "h100_hours": 67.88785008014827
+      "mib_minutes": 1158506322,
+      "rated_mib_minutes": 1158506322,
+      "h100_hours": 68.03888927404667
     },
     {
       "nickname": "tarutani",
-      "mib_minutes": 1076798062,
-      "rated_mib_minutes": 1076798062,
-      "h100_hours": 69.08372698849773
+      "mib_minutes": 1077695710,
+      "rated_mib_minutes": 1077695710,
+      "h100_hours": 69.1413170525517
     },
     {
       "nickname": "yangliu",
