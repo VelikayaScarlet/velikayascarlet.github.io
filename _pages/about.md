@@ -196,7 +196,7 @@ For Full Publications, see my <a href='https://scholar.google.com/citations?user
 
 <div class="beyond-item">
 <span class="beyond-emoji">📜</span>
-<span class="beyond-text">Whenever something moves me, I also enjoy writing classical Chinese poetry (See <a href="{{ '/creations/' | relative_url }}"><strong>Creations</strong></a>).</span>
+<span class="beyond-text">Whenever something moves me, I also enjoy writing classical Chinese poetry (See <a href="{{ '/creations/' | relative_url }}"><strong>Creations</strong></a> · <a href="https://sjtuguoxue.space/author/876" target="_blank" rel="noopener noreferrer"><strong>南洋吟游</strong></a>).</span>
 </div>
 
 </div>
