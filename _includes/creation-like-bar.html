@@ -1,0 +1,155 @@
+<div class="creation-like-wrap" data-like-root data-like-slug="{{ page.url | escape }}" data-like-endpoint="{{ site.article_likes_endpoint | default: '' | escape }}">
+  <button type="button" class="creation-like-btn" data-like-btn aria-pressed="false" aria-label="给这篇文章点赞">
+    <span class="creation-like-icon" aria-hidden="true">
+      <svg class="creation-like-heart" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 20.6c-.3 0-.6-.1-.8-.3C6.1 16.2 3 13.1 3 9.2 3 6.3 5.2 4 8 4c1.6 0 3.1.8 4 2.1C12.9 4.8 14.4 4 16 4c2.8 0 5 2.3 5 5.2 0 3.9-3.1 7-8.2 11.1-.2.2-.5.3-.8.3z"/>
+      </svg>
+      <span class="creation-like-ring"></span>
+      <span class="creation-like-sparks">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </span>
+    </span>
+    <span class="creation-like-label" data-like-label>赞</span>
+    <span class="creation-like-count" data-like-count>0</span>
+    <span class="creation-like-plus" aria-hidden="true">+1</span>
+  </button>
+  <span class="creation-like-note" data-like-note role="status" aria-live="polite"></span>
+</div>
+
+<script>
+(function () {
+  var root = document.querySelector('[data-like-root]');
+  if (!root || root.dataset.likeInit === '1') return;
+  root.dataset.likeInit = '1';
+
+  var btn = root.querySelector('[data-like-btn]');
+  var countEl = root.querySelector('[data-like-count]');
+  var labelEl = root.querySelector('[data-like-label]');
+  var noteEl = root.querySelector('[data-like-note]');
+
+  var endpoint = (root.dataset.likeEndpoint || '').trim();
+  var rawSlug = root.dataset.likeSlug || window.location.pathname;
+  var slug = rawSlug;
+  try { slug = decodeURIComponent(rawSlug); } catch (e) {}
+
+  function todayJST() {
+    return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+  }
+
+  var storageKey = 'creation-like:' + todayJST() + ':' + slug;
+  var countCacheKey = 'creation-like-count:' + slug;
+  var likedToday = false;
+  var count = 0;
+  var busy = false;
+  var noteTimer = null;
+
+  try {
+    likedToday = localStorage.getItem(storageKey) === '1';
+    var cached = parseInt(localStorage.getItem(countCacheKey) || '0', 10);
+    if (!isNaN(cached) && cached >= 0) count = cached;
+  } catch (e) {}
+
+  function render() {
+    countEl.textContent = String(count);
+    btn.classList.toggle('is-liked', likedToday);
+    btn.setAttribute('aria-pressed', likedToday ? 'true' : 'false');
+    labelEl.textContent = likedToday ? '已赞' : '赞';
+  }
+
+  function showNote(text) {
+    if (!noteEl) return;
+    noteEl.textContent = text;
+    noteEl.classList.add('is-visible');
+    clearTimeout(noteTimer);
+    noteTimer = setTimeout(function () {
+      noteEl.classList.remove('is-visible');
+    }, 2000);
+  }
+
+  function triggerBurst() {
+    btn.classList.remove('is-bursting');
+    void btn.offsetWidth;
+    btn.classList.add('is-bursting');
+    setTimeout(function () { btn.classList.remove('is-bursting'); }, 760);
+  }
+
+  function triggerShake() {
+    btn.classList.remove('is-shaking');
+    void btn.offsetWidth;
+    btn.classList.add('is-shaking');
+    setTimeout(function () { btn.classList.remove('is-shaking'); }, 420);
+  }
+
+  render();
+
+  if (endpoint) {
+    fetch(endpoint + '?slug=' + encodeURIComponent(slug), { method: 'GET', mode: 'cors' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (!data || typeof data.count !== 'number') return;
+        count = data.count;
+        likedToday = Boolean(data.likedToday);
+        try {
+          localStorage.setItem(countCacheKey, String(count));
+          if (likedToday) localStorage.setItem(storageKey, '1');
+        } catch (e) {}
+        render();
+      })
+      .catch(function () {});
+  }
+
+  btn.addEventListener('click', function () {
+    if (busy) return;
+    if (likedToday) {
+      triggerShake();
+      showNote('今日已赞过');
+      return;
+    }
+
+    if (!endpoint) {
+      count += 1;
+      likedToday = true;
+      try {
+        localStorage.setItem(countCacheKey, String(count));
+        localStorage.setItem(storageKey, '1');
+      } catch (e) {}
+      render();
+      triggerBurst();
+      return;
+    }
+
+    busy = true;
+    btn.classList.add('is-loading');
+
+    fetch(endpoint, {
+      method: 'POST',
+      mode: 'cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ slug: slug })
+    })
+      .then(function (res) { return res.ok ? res.json() : Promise.reject(new Error('HTTP ' + res.status)); })
+      .then(function (data) {
+        if (typeof data.count === 'number') count = data.count;
+        likedToday = true;
+        try {
+          localStorage.setItem(countCacheKey, String(count));
+          localStorage.setItem(storageKey, '1');
+        } catch (e) {}
+        render();
+        if (data.alreadyLiked) {
+          triggerShake();
+          showNote('今日已赞过');
+        } else {
+          triggerBurst();
+        }
+      })
+      .catch(function () {
+        showNote('网络稍忙，请稍后再试');
+      })
+      .finally(function () {
+        busy = false;
+        btn.classList.remove('is-loading');
+      });
+  });
+})();
+</script>

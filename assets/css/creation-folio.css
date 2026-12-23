@@ -914,3 +914,199 @@
     to { opacity: 1; transform: translateY(0); }
   }
 }
+
+/* ==========================================================================
+   Compact Article Like Button
+   ========================================================================== */
+
+.creation-like-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 26px auto 12px;
+  min-height: 38px;
+  position: relative;
+}
+
+.creation-like-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 15px 0 13px;
+  border-radius: 999px;
+  border: 1px solid var(--folio-line-strong);
+  background: var(--folio-card);
+  color: var(--folio-muted);
+  font: 500 13.5px/1 "Inter", "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+  cursor: pointer;
+  user-select: none;
+  box-shadow: var(--folio-shadow-sm);
+  transition:
+    transform 180ms var(--folio-ease),
+    border-color 200ms ease,
+    background-color 200ms ease,
+    color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.creation-like-btn:hover {
+  border-color: var(--folio-red);
+  color: var(--folio-red);
+  transform: translateY(-1px);
+}
+
+.creation-like-btn:active {
+  transform: scale(0.96);
+}
+
+.creation-like-btn.is-liked {
+  border-color: var(--folio-red);
+  background: var(--folio-red-soft);
+  color: var(--folio-red);
+}
+
+.creation-like-btn.is-loading {
+  opacity: 0.72;
+  pointer-events: none;
+}
+
+.creation-like-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+}
+
+.creation-like-heart {
+  display: block;
+  transition: transform 220ms var(--folio-ease), fill 200ms ease;
+}
+
+.creation-like-btn.is-liked .creation-like-heart {
+  fill: currentColor;
+}
+
+.creation-like-count {
+  font-family: var(--folio-mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  padding-left: 6px;
+  border-left: 1px solid var(--folio-line);
+}
+
+.creation-like-ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1.5px solid var(--folio-red);
+  opacity: 0;
+  transform: scale(0.5);
+  pointer-events: none;
+}
+
+.creation-like-sparks {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.creation-like-sparks i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 4px;
+  height: 4px;
+  margin: -2px 0 0 -2px;
+  border-radius: 50%;
+  background: var(--folio-red);
+  opacity: 0;
+}
+
+.creation-like-sparks i:nth-child(1) { --tx: 0px; --ty: -16px; }
+.creation-like-sparks i:nth-child(2) { --tx: 14px; --ty: -8px; }
+.creation-like-sparks i:nth-child(3) { --tx: 14px; --ty: 8px; }
+.creation-like-sparks i:nth-child(4) { --tx: 0px; --ty: 16px; }
+.creation-like-sparks i:nth-child(5) { --tx: -14px; --ty: 8px; }
+.creation-like-sparks i:nth-child(6) { --tx: -14px; --ty: -8px; }
+
+.creation-like-plus {
+  position: absolute;
+  top: -6px;
+  right: 10px;
+  font: 600 12px/1 var(--folio-mono);
+  color: var(--folio-red);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.creation-like-note {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 4px);
+  transform: translate(-50%, -2px);
+  font-size: 12px;
+  color: var(--folio-muted);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms ease, transform 200ms var(--folio-ease);
+}
+
+.creation-like-note.is-visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .creation-like-btn.is-bursting .creation-like-heart {
+    animation: like-heart-pop 520ms var(--folio-ease);
+  }
+  .creation-like-btn.is-bursting .creation-like-ring {
+    animation: like-ring-burst 560ms var(--folio-ease);
+  }
+  .creation-like-btn.is-bursting .creation-like-sparks i {
+    animation: like-spark-fly 620ms var(--folio-ease);
+  }
+  .creation-like-btn.is-bursting .creation-like-plus {
+    animation: like-float-up 720ms var(--folio-ease);
+  }
+  .creation-like-btn.is-shaking {
+    animation: like-gentle-shake 360ms ease;
+  }
+
+  @keyframes like-heart-pop {
+    0% { transform: scale(0.8); }
+    40% { transform: scale(1.34); }
+    72% { transform: scale(0.94); }
+    100% { transform: scale(1); }
+  }
+
+  @keyframes like-ring-burst {
+    0% { opacity: 0.75; transform: scale(0.55); }
+    100% { opacity: 0; transform: scale(1.85); }
+  }
+
+  @keyframes like-spark-fly {
+    0% { opacity: 0.95; transform: translate(0, 0) scale(1); }
+    70% { opacity: 0.85; }
+    100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(0.25); }
+  }
+
+  @keyframes like-float-up {
+    0% { opacity: 0; transform: translateY(4px) scale(0.85); }
+    25% { opacity: 1; transform: translateY(-6px) scale(1); }
+    100% { opacity: 0; transform: translateY(-20px) scale(0.95); }
+  }
+
+  @keyframes like-gentle-shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-3px); }
+    55% { transform: translateX(3px); }
+    80% { transform: translateX(-1.5px); }
+  }
+}

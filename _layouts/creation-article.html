@@ -36,6 +36,8 @@ layout: compress
         {{ content }}
       </article>
 
+      {% include creation-like-bar.html %}
+
       <nav class="creation-article-return" aria-label="返回作品目录">
         <a href="{{ creation_collection_url | relative_url }}">← 返回{{ creation_collection }}</a>
       </nav>

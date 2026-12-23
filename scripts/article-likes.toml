@@ -1,0 +1,14 @@
+name = "velikaya-article-likes"
+main = "article-likes.mjs"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+# Fill in the KV namespace ID after running:
+# npx wrangler kv namespace create LIKES_KV
+[[kv_namespaces]]
+binding = "LIKES_KV"
+id = "7a7ad870cd174583b2521c98ee354c65"
+
+[observability]
+enabled = true
