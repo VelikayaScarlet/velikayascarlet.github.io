@@ -86,6 +86,7 @@ hide_nav: true
         </div>
         <div class="folio-group">
           <h3>随笔与回忆录</h3>
+          <a class="folio-link" href="{{ '/creations/essays/labor-to-life/' | relative_url }}"><b>从劳动的意义到生活的意义</b></a>
           <a class="folio-link" href="{{ '/creations/guisui-zaji/' | relative_url }}"><b>归绥杂记</b></a>
           <a class="folio-link" href="{{ '/creations/liubin-memoir/' | relative_url }}"><b>刘彬回忆录——我的大学</b></a>
           <a class="folio-link" href="{{ '/creations/political/' | relative_url }}"><b>玻璃蒂克</b><span>受保护</span></a>

@@ -7,6 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 GROUPS = [
+    ("creations/essays/从劳动的意义到生活的意义.md", "从劳动的意义到生活的意义", "/creations/essays/labor-to-life/"),
     ("creations/essays/访谈/xinshi-source.md", "十年心事付江花", "/creations/interviews/xinshi/"),
     ("creations/essays/访谈/atypical-source.md", "晴岚的非典型恋爱自述", "/creations/interviews/atypical/"),
     ("creations/essays/红河语/红河语语法.pdf", "红河语语法", "/creations/languages/honghe/grammar/"),
