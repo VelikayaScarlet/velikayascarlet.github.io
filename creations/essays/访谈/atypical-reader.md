@@ -1,6 +1,6 @@
 ---
 permalink: /creations/interviews/atypical/
-title: "晴岚的非典型恋爱自述"
+title: "已有奇缘证此身"
 layout: creation-home
 author_profile: false
 ---

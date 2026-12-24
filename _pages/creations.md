@@ -78,23 +78,47 @@ hide_nav: true
       <header class="folio-chapter-title">
         <span aria-hidden="true">02</span><h2 id="folio-library-title">文库</h2>
       </header>
-      <div class="folio-chapter-content">
-        <div class="folio-group">
-          <h3>小说</h3>
-          <a class="folio-link" href="{{ '/creations/stories/yexing/' | relative_url }}"><b>事物替我们说话</b></a>
-          <a class="folio-link" href="{{ '/creations/cmbpre/' | relative_url }}"><b>联合军前传</b></a>
+      <div class="folio-chapter-content folio-library-grid">
+        <div class="folio-group folio-group--fiction">
+          <h3><span>小说</span><em aria-hidden="true">02</em></h3>
+          <a class="folio-link folio-link--rich" href="{{ '/creations/stories/yexing/' | relative_url }}">
+            <div class="folio-link__main"><b>事物替我们说话</b><small>短篇故事集 · 借物叙事</small></div>
+            <i class="folio-link__arrow" aria-hidden="true">→</i>
+          </a>
+          <a class="folio-link folio-link--rich" href="{{ '/creations/cmbpre/' | relative_url }}">
+            <div class="folio-link__main"><b>联合军前传</b><small>架空世界观长篇前传</small></div>
+            <i class="folio-link__arrow" aria-hidden="true">→</i>
+          </a>
         </div>
-        <div class="folio-group">
-          <h3>随笔与回忆录</h3>
-          <a class="folio-link" href="{{ '/creations/essays/labor-to-life/' | relative_url }}"><b>从劳动的意义到生活的意义</b></a>
-          <a class="folio-link" href="{{ '/creations/guisui-zaji/' | relative_url }}"><b>归绥杂记</b></a>
-          <a class="folio-link" href="{{ '/creations/liubin-memoir/' | relative_url }}"><b>刘彬回忆录——我的大学</b></a>
-          <a class="folio-link" href="{{ '/creations/political/' | relative_url }}"><b>玻璃蒂克</b><span>受保护</span></a>
+        <div class="folio-group folio-group--essays">
+          <h3><span>随笔与回忆录</span><em aria-hidden="true">04</em></h3>
+          <a class="folio-link folio-link--rich" href="{{ '/creations/essays/labor-to-life/' | relative_url }}">
+            <div class="folio-link__main"><b>从劳动的意义到生活的意义</b><small>关于劳动与日常的思考随笔</small></div>
+            <i class="folio-link__arrow" aria-hidden="true">→</i>
+          </a>
+          <a class="folio-link folio-link--rich" href="{{ '/creations/guisui-zaji/' | relative_url }}">
+            <div class="folio-link__main"><b>归绥杂记</b><small>塞北旧事与生活随记</small></div>
+            <i class="folio-link__arrow" aria-hidden="true">→</i>
+          </a>
+          <a class="folio-link folio-link--rich" href="{{ '/creations/liubin-memoir/' | relative_url }}">
+            <div class="folio-link__main"><b>刘彬回忆录——我的大学</b><small>大学时光个人回忆录</small></div>
+            <span class="folio-pill">PDF</span>
+          </a>
+          <a class="folio-link folio-link--rich" href="{{ '/creations/political/' | relative_url }}">
+            <div class="folio-link__main"><b>玻璃蒂克</b><small>政治与社会随笔</small></div>
+            <span class="folio-pill folio-pill--lock">受保护</span>
+          </a>
         </div>
-        <div class="folio-group">
-          <h3>访谈</h3>
-          <a class="folio-link" href="{{ '/creations/interviews/xinshi/' | relative_url }}"><b>十年心事付江花</b></a>
-          <a class="folio-link" href="{{ '/creations/interviews/atypical/' | relative_url }}"><b>晴岚的非典型恋爱自述</b></a>
+        <div class="folio-group folio-group--interviews">
+          <h3><span>访谈</span><em aria-hidden="true">02</em></h3>
+          <a class="folio-link folio-link--rich" href="{{ '/creations/interviews/xinshi/' | relative_url }}">
+            <div class="folio-link__main"><b>十年心事付江花</b><small>创作历程与心事访谈</small></div>
+            <i class="folio-link__arrow" aria-hidden="true">→</i>
+          </a>
+          <a class="folio-link folio-link--rich" href="{{ '/creations/interviews/atypical/' | relative_url }}">
+            <div class="folio-link__main"><b>已有奇缘证此身</b><small>关于感情与自我的对谈</small></div>
+            <i class="folio-link__arrow" aria-hidden="true">→</i>
+          </a>
         </div>
       </div>
     </section>
@@ -102,15 +126,40 @@ hide_nav: true
       <header class="folio-chapter-title">
         <span aria-hidden="true">03</span><h2 id="folio-languages-title">语言档案</h2>
       </header>
-      <div class="folio-chapter-content">
-        <div class="folio-group">
-          <h3>红河语</h3>
-          <a class="folio-link" href="{{ '/creations/essays/红河语/红河语语法.pdf' | relative_url }}"><b>红河语语法</b><span>PDF</span></a>
-          <a class="folio-link" href="{{ '/creations/essays/红河语/红河语发音.pdf' | relative_url }}"><b>红河语音系与拼写</b><span>PDF</span></a>
+      <div class="folio-chapter-content folio-dossier-grid">
+        <div class="folio-dossier">
+          <div class="folio-dossier__head">
+            <span class="folio-dossier__seal" aria-hidden="true">红</span>
+            <div>
+              <h3>红河语</h3>
+              <p>人造语言档案 · 语法体系与音系拼写</p>
+            </div>
+          </div>
+          <div class="folio-dossier__files">
+            <a class="folio-dossier__item" href="{{ '/creations/essays/红河语/红河语语法.pdf' | relative_url }}" target="_blank" rel="noopener">
+              <b>红河语语法</b>
+              <span class="folio-pill">PDF ↗</span>
+            </a>
+            <a class="folio-dossier__item" href="{{ '/creations/essays/红河语/红河语发音.pdf' | relative_url }}" target="_blank" rel="noopener">
+              <b>红河语音系与拼写</b>
+              <span class="folio-pill">PDF ↗</span>
+            </a>
+          </div>
         </div>
-        <div class="folio-group">
-          <h3>别利语</h3>
-          <a class="folio-link" href="{{ '/creations/essays/别利语/别利语简述%5B18.7.A2%5D.pdf' | relative_url }}"><b>别利语简述</b><span>PDF</span></a>
+        <div class="folio-dossier folio-dossier--alt">
+          <div class="folio-dossier__head">
+            <span class="folio-dossier__seal" aria-hidden="true">别</span>
+            <div>
+              <h3>别利语</h3>
+              <p>人造语言档案 · 版本 18.7.A2</p>
+            </div>
+          </div>
+          <div class="folio-dossier__files">
+            <a class="folio-dossier__item" href="{{ '/creations/essays/别利语/别利语简述%5B18.7.A2%5D.pdf' | relative_url }}" target="_blank" rel="noopener">
+              <b>别利语简述</b>
+              <span class="folio-pill">PDF ↗</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -120,9 +169,15 @@ hide_nav: true
           <span aria-hidden="true">04</span><h2 id="folio-settings-title">设定</h2>
         </header>
         <div class="folio-chapter-content">
-          <div class="folio-group folio-group--cards">
-            <a class="folio-link" href="{{ '/creations/settings/identity-number/' | relative_url }}"><b>新版身份证号码设定</b><span class="folio-link-tag">交互工具</span></a>
-            <a class="folio-link" href="{{ '/creations/settings/army-organization/' | relative_url }}"><b>陆军编制与军衔</b><span class="folio-link-tag">设定</span></a>
+          <div class="folio-group folio-group--cards folio-group--settings">
+            <a class="folio-link folio-link--rich" href="{{ '/creations/settings/identity-number/' | relative_url }}">
+              <div class="folio-link__main"><b>新版身份证号码设定</b><small>支持在线生成与编码规则查询</small></div>
+              <span class="folio-pill folio-pill--accent">交互工具</span>
+            </a>
+            <a class="folio-link folio-link--rich" href="{{ '/creations/settings/army-organization/' | relative_url }}">
+              <div class="folio-link__main"><b>陆军编制与军衔</b><small>架空军队层级、编制与衔级图谱</small></div>
+              <span class="folio-pill">设定档案</span>
+            </a>
           </div>
         </div>
       </section>
@@ -131,9 +186,19 @@ hide_nav: true
           <span aria-hidden="true">05</span><h2 id="folio-games-title">小游戏</h2>
         </header>
         <div class="folio-chapter-content">
-          <div class="folio-group folio-group--cards">
-            <a class="folio-link folio-link--featured" href="{{ '/koochess/' | relative_url }}"><b>丂棋（KooChess）</b><span class="folio-link-tag">10×10 / 8×8 策略棋</span></a>
-          </div>
+          <a class="folio-game-card" href="{{ '/koochess/' | relative_url }}">
+            <div class="folio-game-card__board" aria-hidden="true">
+              <span class="folio-game-piece folio-game-piece--dark"></span>
+              <span class="folio-game-piece folio-game-piece--light"></span>
+              <span class="folio-game-piece folio-game-piece--red"></span>
+            </div>
+            <div class="folio-game-card__body">
+              <span class="folio-pill folio-pill--accent">10×10 / 8×8 策略棋</span>
+              <b>丂棋（KooChess）</b>
+              <p>原创抽象策略棋类游戏，支持浏览器直接开局对弈。</p>
+              <span class="folio-game-card__cta">开始对弈 <i aria-hidden="true">↗</i></span>
+            </div>
+          </a>
         </div>
       </section>
     </div>
