@@ -115,6 +115,15 @@ For Full Publications, see my <a href='https://scholar.google.com/citations?user
 
 <ul class="publication-showcase">
   <li class="publication-row">
+    <a class="publication-figure" href="{{ '/images/publications/genread.png' | relative_url }}"><img src="{{ '/images/publications/genread.png' | relative_url }}" alt="Figure from the GenRead-CN paper" loading="lazy" width="204" height="122"></a>
+    <div class="publication-citation">
+      <span class="publication-venue publication-venue--other">arXiv 2026</span>
+      <h3 class="publication-title"><a href="https://arxiv.org/abs/2612.32301">Can MLLMs Read What Humans Can? Benchmarking Human-Aligned Chinese Text Recovery in AI-Generated Visual Content</a></h3>
+      <p class="publication-authors"><strong>Tian Lan</strong>, Qingyuan Qiu, Chenxi Zhou, Jiang Li</p>
+    </div>
+  </li>
+
+  <li class="publication-row">
     <a class="publication-figure" href="{{ '/images/publications/april.png' | relative_url }}"><img src="{{ '/images/publications/april.png' | relative_url }}" alt="Figure from the april paper" loading="lazy" width="204" height="122"></a>
     <div class="publication-citation">
       <span class="publication-venue publication-venue--other">arXiv 2026</span>
