@@ -110,13 +110,17 @@ hide_nav: true
           </a>
         </div>
         <div class="folio-group folio-group--interviews">
-          <h3><span>访谈</span><em aria-hidden="true">02</em></h3>
+          <h3><span>访谈</span><em aria-hidden="true">03</em></h3>
           <a class="folio-link folio-link--rich" href="{{ '/creations/interviews/xinshi/' | relative_url }}">
             <div class="folio-link__main"><b>十年心事付江花</b><small>创作历程与心事访谈</small></div>
             <i class="folio-link__arrow" aria-hidden="true">→</i>
           </a>
           <a class="folio-link folio-link--rich" href="{{ '/creations/interviews/atypical/' | relative_url }}">
             <div class="folio-link__main"><b>已有奇缘证此身</b><small>关于感情与自我的对谈</small></div>
+            <i class="folio-link__arrow" aria-hidden="true">→</i>
+          </a>
+          <a class="folio-link folio-link--rich" href="{{ '/creations/interviews/gender/' | relative_url }}">
+            <div class="folio-link__main"><b>把性别当作一种属性，而不是现成的答案</b><small>关于称呼、身体偏好与自我追问的对谈</small></div>
             <i class="folio-link__arrow" aria-hidden="true">→</i>
           </a>
         </div>
