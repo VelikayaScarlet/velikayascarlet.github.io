@@ -120,7 +120,7 @@ hide_nav: true
             <i class="folio-link__arrow" aria-hidden="true">→</i>
           </a>
           <a class="folio-link folio-link--rich" href="{{ '/creations/interviews/gender/' | relative_url }}">
-            <div class="folio-link__main"><b>把性别当作一种属性，而不是现成的答案</b><small>关于称呼、身体偏好与自我追问的对谈</small></div>
+            <div class="folio-link__main"><b>未完成的性别追问</b><small>关于称呼、身体偏好与自我追问的对谈</small></div>
             <i class="folio-link__arrow" aria-hidden="true">→</i>
           </a>
         </div>

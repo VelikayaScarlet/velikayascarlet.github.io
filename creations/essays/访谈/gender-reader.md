@@ -1,6 +1,6 @@
 ---
 permalink: /creations/interviews/gender/
-title: "把性别当作一种属性，而不是现成的答案"
+title: "未完成的性别追问"
 layout: creation-home
 author_profile: false
 ---
