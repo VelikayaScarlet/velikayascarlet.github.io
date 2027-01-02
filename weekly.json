@@ -1,8 +1,8 @@
 {
   "week": "2026-W53",
   "identity": "account",
-  "slot_end": 1798851600,
-  "source_time": "2027-01-02T09:55:28.806000+09:00",
+  "slot_end": 1798851780,
+  "source_time": "2027-01-02T10:00:29.649000+09:00",
   "daily": {
     "2026-12-03": [
       {
@@ -1837,45 +1837,45 @@
     "2027-01-02": [
       {
         "nickname": "yihang",
-        "mib_minutes": 181287840,
-        "rated_mib_minutes": 181287840,
-        "h100_hours": 14.684900054670438
+        "mib_minutes": 182784582,
+        "rated_mib_minutes": 182784582,
+        "h100_hours": 14.806531834785902
       },
       {
         "nickname": "dpli",
-        "mib_minutes": 99659688,
-        "rated_mib_minutes": 99659688,
-        "h100_hours": 8.66354100884928
+        "mib_minutes": 100311012,
+        "rated_mib_minutes": 100311012,
+        "h100_hours": 8.72624397942571
       },
       {
         "nickname": "jivnesh",
-        "mib_minutes": 16692006,
-        "rated_mib_minutes": 16692006,
-        "h100_hours": 0.9610665535141237
+        "mib_minutes": 16830150,
+        "rated_mib_minutes": 16830150,
+        "h100_hours": 0.969020395489058
       },
       {
         "nickname": "tarutani",
-        "mib_minutes": 145044720,
-        "rated_mib_minutes": 145044720,
-        "h100_hours": 11.52574240069738
+        "mib_minutes": 145965048,
+        "rated_mib_minutes": 145965048,
+        "h100_hours": 11.584787536954202
       },
       {
         "nickname": "huang",
-        "mib_minutes": 32652000,
-        "rated_mib_minutes": 32652000,
-        "h100_hours": 1.7326962505858765
+        "mib_minutes": 32924100,
+        "rated_mib_minutes": 32924100,
+        "h100_hours": 1.7471353860074255
       },
       {
         "nickname": "urvashi",
-        "mib_minutes": 94123284,
-        "rated_mib_minutes": 94123284,
-        "h100_hours": 4.994703579555005
+        "mib_minutes": 94923456,
+        "rated_mib_minutes": 94923456,
+        "h100_hours": 5.037165144672725
       },
       {
         "nickname": "arseny",
-        "mib_minutes": 21568758,
-        "rated_mib_minutes": 21568758,
-        "h100_hours": 1.302737013347641
+        "mib_minutes": 21596922,
+        "rated_mib_minutes": 21596922,
+        "h100_hours": 1.303553055229898
       },
       {
         "nickname": "lan",
@@ -1891,9 +1891,9 @@
       },
       {
         "nickname": "yangliu",
-        "mib_minutes": 49426284,
-        "rated_mib_minutes": 49426284,
-        "h100_hours": 3.733149360480589
+        "mib_minutes": 50239980,
+        "rated_mib_minutes": 50239980,
+        "h100_hours": 3.794607525169353
       }
     ]
   },
@@ -30699,39 +30699,31 @@
         "rated_mib_minutes": 979764,
         "h100_hours": 0.06698064678537576
       }
-    ]
-  },
-  "five_minutes": {
-    "2027-01-02T06:00": [
+    ],
+    "2027-01-02T10": [
       {
         "nickname": "yangliu",
-        "mib_minutes": 803940,
-        "rated_mib_minutes": 803940,
-        "h100_hours": 0.06072129753603899
+        "mib_minutes": 813696,
+        "rated_mib_minutes": 813696,
+        "h100_hours": 0.06145816468876382
       },
       {
         "nickname": "yihang",
-        "mib_minutes": 1496394,
-        "rated_mib_minutes": 1496394,
-        "h100_hours": 0.12161331330500195
-      },
-      {
-        "nickname": "dpli",
-        "mib_minutes": 738240,
-        "rated_mib_minutes": 738240,
-        "h100_hours": 0.06200250617473178
+        "mib_minutes": 1496742,
+        "rated_mib_minutes": 1496742,
+        "h100_hours": 0.12163178011546392
       },
       {
         "nickname": "jivnesh",
-        "mib_minutes": 138024,
-        "rated_mib_minutes": 138024,
-        "h100_hours": 0.007946932800181928
+        "mib_minutes": 138144,
+        "rated_mib_minutes": 138144,
+        "h100_hours": 0.007953841974934303
       },
       {
         "nickname": "tarutani",
-        "mib_minutes": 1387968,
-        "rated_mib_minutes": 1387968,
-        "h100_hours": 0.11904954233626439
+        "mib_minutes": 920328,
+        "rated_mib_minutes": 920328,
+        "h100_hours": 0.05904513625682231
       },
       {
         "nickname": "huang",
@@ -30746,12 +30738,20 @@
         "h100_hours": 0.04246156511772037
       },
       {
+        "nickname": "dpli",
+        "mib_minutes": 651324,
+        "rated_mib_minutes": 651324,
+        "h100_hours": 0.06270297057642923
+      },
+      {
         "nickname": "arseny",
-        "mib_minutes": 164514,
-        "rated_mib_minutes": 164514,
-        "h100_hours": 0.009772259751902362
+        "mib_minutes": 28164,
+        "rated_mib_minutes": 28164,
+        "h100_hours": 0.000816041882256847
       }
-    ],
+    ]
+  },
+  "five_minutes": {
     "2027-01-02T06:05": [
       {
         "nickname": "yangliu",
@@ -33101,6 +33101,56 @@
         "rated_mib_minutes": 73116,
         "h100_hours": 0.0048215536928659705
       }
+    ],
+    "2027-01-02T10:00": [
+      {
+        "nickname": "yangliu",
+        "mib_minutes": 813696,
+        "rated_mib_minutes": 813696,
+        "h100_hours": 0.06145816468876382
+      },
+      {
+        "nickname": "yihang",
+        "mib_minutes": 1496742,
+        "rated_mib_minutes": 1496742,
+        "h100_hours": 0.12163178011546392
+      },
+      {
+        "nickname": "jivnesh",
+        "mib_minutes": 138144,
+        "rated_mib_minutes": 138144,
+        "h100_hours": 0.007953841974934303
+      },
+      {
+        "nickname": "tarutani",
+        "mib_minutes": 920328,
+        "rated_mib_minutes": 920328,
+        "h100_hours": 0.05904513625682231
+      },
+      {
+        "nickname": "huang",
+        "mib_minutes": 272100,
+        "rated_mib_minutes": 272100,
+        "h100_hours": 0.014439135421549006
+      },
+      {
+        "nickname": "urvashi",
+        "mib_minutes": 800172,
+        "rated_mib_minutes": 800172,
+        "h100_hours": 0.04246156511772037
+      },
+      {
+        "nickname": "dpli",
+        "mib_minutes": 651324,
+        "rated_mib_minutes": 651324,
+        "h100_hours": 0.06270297057642923
+      },
+      {
+        "nickname": "arseny",
+        "mib_minutes": 28164,
+        "rated_mib_minutes": 28164,
+        "h100_hours": 0.000816041882256847
+      }
     ]
   },
   "capacity": {
@@ -33110,15 +33160,15 @@
   "ranking": [
     {
       "nickname": "tarutani",
-      "mib_minutes": 2122436464,
-      "rated_mib_minutes": 2122436464,
-      "h100_hours": 181.13165704909514
+      "mib_minutes": 2123356792,
+      "rated_mib_minutes": 2123356792,
+      "h100_hours": 181.19070218535197
     },
     {
       "nickname": "yihang",
-      "mib_minutes": 1922913992,
-      "rated_mib_minutes": 1922913992,
-      "h100_hours": 167.25414645716563
+      "mib_minutes": 1924410734,
+      "rated_mib_minutes": 1924410734,
+      "h100_hours": 167.37577823728108
     },
     {
       "nickname": "youyuan",
@@ -33128,39 +33178,39 @@
     },
     {
       "nickname": "dpli",
-      "mib_minutes": 844151166,
-      "rated_mib_minutes": 844151166,
-      "h100_hours": 75.87482355625404
+      "mib_minutes": 844802490,
+      "rated_mib_minutes": 844802490,
+      "h100_hours": 75.93752652683047
     },
     {
       "nickname": "urvashi",
-      "mib_minutes": 703725276,
-      "rated_mib_minutes": 703725276,
-      "h100_hours": 43.794126972610435
+      "mib_minutes": 704525448,
+      "rated_mib_minutes": 704525448,
+      "h100_hours": 43.836588537728154
     },
     {
       "nickname": "huang",
-      "mib_minutes": 371789168,
-      "rated_mib_minutes": 371789168,
-      "h100_hours": 19.72919568179765
+      "mib_minutes": 372061268,
+      "rated_mib_minutes": 372061268,
+      "h100_hours": 19.7436348172192
     },
     {
       "nickname": "arseny",
-      "mib_minutes": 310667546,
-      "rated_mib_minutes": 310667546,
-      "h100_hours": 14.903900083038062
+      "mib_minutes": 310695710,
+      "rated_mib_minutes": 310695710,
+      "h100_hours": 14.904716124920318
     },
     {
       "nickname": "jivnesh",
-      "mib_minutes": 240491814,
-      "rated_mib_minutes": 240491814,
-      "h100_hours": 13.943799415336349
+      "mib_minutes": 240629958,
+      "rated_mib_minutes": 240629958,
+      "h100_hours": 13.951753257311283
     },
     {
       "nickname": "yangliu",
-      "mib_minutes": 66532098,
-      "rated_mib_minutes": 66532098,
-      "h100_hours": 4.640878742479221
+      "mib_minutes": 67345794,
+      "rated_mib_minutes": 67345794,
+      "h100_hours": 4.702336907167985
     },
     {
       "nickname": "zhong",
